@@ -1,0 +1,9 @@
+#!/bin/sh
+'''exec' "/Users/olamide/Desktop/Vibe Coding/School of AI/llama-text-summarizer/venv/bin/python3" "$0" "$@"
+' '''
+import sys
+from fastapi.cli import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())
